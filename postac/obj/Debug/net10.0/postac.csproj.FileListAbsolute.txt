@@ -1,0 +1,14 @@
+C:\Users\user\source\repos\postac\postac\obj\Debug\net10.0\postac.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\postac\postac\obj\Debug\net10.0\postac.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\postac\postac\obj\Debug\net10.0\postac.AssemblyInfo.cs
+C:\Users\user\source\repos\postac\postac\obj\Debug\net10.0\postac.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\postac\postac\bin\Debug\net10.0\postac.exe
+C:\Users\user\source\repos\postac\postac\bin\Debug\net10.0\postac.deps.json
+C:\Users\user\source\repos\postac\postac\bin\Debug\net10.0\postac.runtimeconfig.json
+C:\Users\user\source\repos\postac\postac\bin\Debug\net10.0\postac.dll
+C:\Users\user\source\repos\postac\postac\bin\Debug\net10.0\postac.pdb
+C:\Users\user\source\repos\postac\postac\obj\Debug\net10.0\postac.dll
+C:\Users\user\source\repos\postac\postac\obj\Debug\net10.0\refint\postac.dll
+C:\Users\user\source\repos\postac\postac\obj\Debug\net10.0\postac.pdb
+C:\Users\user\source\repos\postac\postac\obj\Debug\net10.0\postac.genruntimeconfig.cache
+C:\Users\user\source\repos\postac\postac\obj\Debug\net10.0\ref\postac.dll
